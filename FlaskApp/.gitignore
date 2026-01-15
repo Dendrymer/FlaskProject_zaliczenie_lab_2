@@ -1,0 +1,22 @@
+# Ignoruj folder PyCharm
+.idea/
+
+# Ignoruj wszystko
+*
+
+# Ale nie ignoruj tych katalogów i plików:
+!.gitignore
+!README.md
+!app.py
+!movies.db
+!requirements.txt
+
+# Zachowaj folder templates i tylko te dwa pliki
+!templates/
+!templates/add.html
+!templates/home.html
+
+
+
+
+
